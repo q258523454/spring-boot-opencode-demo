@@ -28,6 +28,7 @@ class StudentIntegrationTest {
     @Autowired
     private TestRestTemplate restTemplate;
 
+    // test
     @Test
     void greet_shouldReturnRealServiceResponse() {
         StudentCreateDTO studentCreateDTO = StudentCreateDTO.builder().name("张三").age(18).build();
